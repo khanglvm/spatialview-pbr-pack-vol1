@@ -139,27 +139,24 @@ from PIL import Image
 out = Path("${cropDir}")
 out.mkdir(parents=True, exist_ok=True)
 
-# SpatialView 3D viewer card from screenshot-1.png (left viewer card region)
+# SpatialView 3D viewer card from screenshot-1.png (full rounded 3D viewer panel with clean margin)
 sv3d = Image.open("/Volumes/Data/projects/personal/spatialview-3d-ar/marketplace-kits/wp-org/screenshot-1.png").convert("RGB")
 w, h = sv3d.size
-# Crop tightly to the rounded 3D viewer panel on the left (x: 2.3%..42.4%, y: 27.6%..88.2%)
-sv3d_card = sv3d.crop((int(w*0.025), int(h*0.280), int(w*0.422), int(h*0.875)))
+sv3d_card = sv3d.crop((int(w*0.022), int(h*0.278), int(w*0.425), int(h*0.878)))
 sv3d_card.save(out / "sv3d-card.png")
 
 # SpatialView Wall Art frame viewer card from screenshot-1.png
 svwa = Image.open("/Volumes/Data/projects/personal/spatialview-wall-art-ar/marketplace-kits/wp-org/screenshot-1.png").convert("RGB")
 w2, h2 = svwa.size
-svwa_card = svwa.crop((int(w2*0.025), int(h2*0.280), int(w2*0.422), int(h2*0.875)))
+svwa_card = svwa.crop((int(w2*0.022), int(h2*0.278), int(w2*0.425), int(h2*0.878)))
 svwa_card.save(out / "svwa-card.png")
 
-# QuoteBlock Checkout Block quote payment + fields from screenshot-2.png
+# QuoteBlock Checkout Block quote payment + fields from screenshot-2.png (clean full width)
 qb = Image.open("/Volumes/Data/projects/personal/quoteblock-woocommerce/marketplace-kits/wp-org/screenshot-2.png").convert("RGB")
 wq, hq = qb.size
-# Left column bottom half: Payment options (Request a Quote / Purchase Order) + PO Number + Company + Submit
-qb_left = qb.crop((int(wq*0.024), int(hq*0.525), int(wq*0.676), int(hq*0.975)))
+qb_left = qb.crop((int(wq*0.020), int(hq*0.528), int(wq*0.678), int(hq*0.976)))
 qb_left.save(out / "qb-quote-panel.png")
-# Right column top: Order summary with volume discount
-qb_right = qb.crop((int(wq*0.700), int(hq*0.088), int(wq*0.972), int(hq*0.430)))
+qb_right = qb.crop((int(wq*0.698), int(hq*0.086), int(wq*0.976), int(hq*0.432)))
 qb_right.save(out / "qb-summary-panel.png")
 print("Cropped UI panels:", sv3d_card.size, svwa_card.size, qb_left.size, qb_right.size)
 `,
@@ -286,12 +283,16 @@ print("Cropped UI panels:", sv3d_card.size, svwa_card.size, qb_left.size, qb_rig
               <span class="badge-cobalt" style="font-size:17px;padding:9px 16px;">2 Woo Plugins | GLB + AR</span>
             </div>
           </div>
-          <div style="width:700px;display:grid;grid-template-columns:1fr 1fr;gap:18px;z-index:2;align-items:stretch;">
-            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:8px;box-shadow:0 22px 44px rgba(0,0,0,0.58);">
-              <img src="${sv3dUri}" style="width:100%;height:390px;object-fit:cover;object-position:center;border-radius:12px;display:block;" />
+          <div style="width:724px;display:grid;grid-template-columns:1fr 1fr;gap:18px;z-index:2;align-items:center;">
+            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:7px;box-shadow:0 22px 44px rgba(0,0,0,0.58);">
+              <div style="background:#F3F2EE;border-radius:12px;overflow:hidden;aspect-ratio:1/1.01;">
+                <img src="${sv3dUri}" style="width:100%;height:100%;object-fit:contain;display:block;" />
+              </div>
             </div>
-            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:8px;box-shadow:0 22px 44px rgba(0,0,0,0.58);">
-              <img src="${svwaUri}" style="width:100%;height:390px;object-fit:cover;object-position:center;border-radius:12px;display:block;" />
+            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:7px;box-shadow:0 22px 44px rgba(0,0,0,0.58);">
+              <div style="background:#F3F2EE;border-radius:12px;overflow:hidden;aspect-ratio:1/1.01;">
+                <img src="${svwaUri}" style="width:100%;height:100%;object-fit:contain;display:block;" />
+              </div>
             </div>
           </div>
           <div class="whop-scrim"></div>
@@ -322,12 +323,16 @@ print("Cropped UI panels:", sv3d_card.size, svwa_card.size, qb_left.size, qb_rig
               <span class="badge-cobalt" style="font-size:17px;padding:9px 16px;">HPOS + Checkout Block B2B</span>
             </div>
           </div>
-          <div style="width:730px;display:grid;grid-template-columns:1.42fr 0.92fr;gap:16px;z-index:2;align-items:stretch;">
-            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:8px;box-shadow:0 22px 44px rgba(0,0,0,0.58);">
-              <img src="${qbLeftUri}" style="width:100%;height:390px;object-fit:cover;object-position:top center;border-radius:12px;display:block;background:#FFFFFF;" />
+          <div style="width:748px;display:grid;grid-template-columns:1.68fr 1fr;gap:16px;z-index:2;align-items:stretch;">
+            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:7px;box-shadow:0 22px 44px rgba(0,0,0,0.58);display:flex;">
+              <div style="background:#FFFFFF;border-radius:12px;padding:10px;width:100%;display:flex;align-items:center;justify-content:center;">
+                <img src="${qbLeftUri}" style="width:100%;height:auto;max-height:352px;object-fit:contain;display:block;" />
+              </div>
             </div>
-            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:8px;box-shadow:0 22px 44px rgba(0,0,0,0.58);">
-              <img src="${qbRightUri}" style="width:100%;height:390px;object-fit:cover;object-position:top center;border-radius:12px;display:block;background:#FFFFFF;" />
+            <div style="background:#141821;border:1.5px solid rgba(244,246,250,0.16);border-radius:18px;padding:7px;box-shadow:0 22px 44px rgba(0,0,0,0.58);display:flex;">
+              <div style="background:#FFFFFF;border-radius:12px;padding:8px;width:100%;display:flex;align-items:center;justify-content:center;">
+                <img src="${qbRightUri}" style="width:100%;height:auto;max-height:352px;object-fit:contain;display:block;" />
+              </div>
             </div>
           </div>
           <div class="whop-scrim"></div>
