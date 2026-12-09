@@ -5,7 +5,10 @@ Eight tileable 2K (2048x2048 px) PBR material sets, two lightweight studio HDRI 
 Live interactive WebGL material viewer and free MIT 1K sample:
 https://khanglvm.github.io/spatialview-pbr-pack-vol1/
 
-Commercial pack and studio catalog ($39 one-time commercial license):
+Commercial pack direct checkout ($39 one-time commercial license):
+https://whop.com/checkout/plan_gZV6lM8LSAUQT
+
+Studio catalog:
 https://store.khangle.dev
 
 ## Included deliverables
