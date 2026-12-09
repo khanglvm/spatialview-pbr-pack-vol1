@@ -1,0 +1,22 @@
+{
+  "name": "spatialview-pbr-pack-vol1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.15.0",
+  "scripts": {
+    "dev": "vite showcase",
+    "build": "vite build showcase --outDir ../docs --emptyOutDir",
+    "preview": "vite preview showcase --outDir ../docs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "^1.65.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

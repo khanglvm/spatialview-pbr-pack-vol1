@@ -1,0 +1,258 @@
+{
+  "$schema": "https://store.khangle.dev/schemas/spatialview-materials-v1.json",
+  "pack": {
+    "id": "spatialview-pbr-materials-vol1",
+    "name": "SpatialView PBR E-Commerce Material & Lighting Pack Vol 1",
+    "version": "1.0.0",
+    "publisher": "Khangle Studio",
+    "website": "https://store.khangle.dev",
+    "license": "SpatialView Commercial License (Unlimited Personal & Client Projects)",
+    "calibration": {
+      "workflow": "metallic-roughness",
+      "normalConvention": "OpenGL (+Y)",
+      "colorSpace": {
+        "albedo": "sRGB",
+        "normal": "Linear (Non-Color)",
+        "roughness": "Linear (Non-Color)",
+        "metallic": "Linear (Non-Color)",
+        "ao": "Linear (Non-Color)"
+      },
+      "toneMapping": "ACESFilmicToneMapping",
+      "targets": [
+        "Three.js (r170+)",
+        "@google/model-viewer (4.x)",
+        "SpatialView 3D & AR for WooCommerce",
+        "Blender 4.x / 5.2 LTS",
+        "Unity URP / HDRP",
+        "Unreal Engine 5",
+        "Apple AR Quick Look (UsdPreviewSurface)"
+      ]
+    }
+  },
+  "lighting": [
+    {
+      "id": "studio-softbox-neutral",
+      "label": "Studio Softbox Neutral",
+      "file": "hdri/studio-softbox-neutral.hdr",
+      "resolution": "1024x512",
+      "exposure": 1.0,
+      "description": "Balanced three-point product photography softbox dome at 6000K neutral white."
+    },
+    {
+      "id": "studio-warm-gallery",
+      "label": "Studio Warm Gallery",
+      "file": "hdri/studio-warm-gallery.hdr",
+      "resolution": "1024x512",
+      "exposure": 1.0,
+      "description": "Sunlit gallery interior with tall architectural window reflection and cool-sky fill."
+    }
+  ],
+  "materials": [
+    {
+      "id": "01-boucle-cream",
+      "name": "Boucle Cream",
+      "category": "Fabric",
+      "swatchHex": "#E6DDD0",
+      "resolution": "2048x2048",
+      "tileRepeat": [2, 2],
+      "normalScale": 1.0,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.35,
+      "sheenRoughness": 0.65,
+      "sheenColor": "#F4EFE6",
+      "maps": {
+        "albedo": "materials/01-boucle-cream/albedo.png",
+        "albedoWebp": "materials/01-boucle-cream/albedo.webp",
+        "normal": "materials/01-boucle-cream/normal.png",
+        "normalWebp": "materials/01-boucle-cream/normal.webp",
+        "roughness": "materials/01-boucle-cream/roughness.png",
+        "roughnessWebp": "materials/01-boucle-cream/roughness.webp",
+        "metallic": "materials/01-boucle-cream/metallic.png",
+        "metallicWebp": "materials/01-boucle-cream/metallic.webp",
+        "ao": "materials/01-boucle-cream/ao.png",
+        "aoWebp": "materials/01-boucle-cream/ao.webp",
+        "preview": "materials/01-boucle-cream/preview.webp"
+      }
+    },
+    {
+      "id": "02-warm-walnut",
+      "name": "Warm Walnut",
+      "category": "Wood",
+      "swatchHex": "#543624",
+      "resolution": "2048x2048",
+      "tileRepeat": [1.5, 1.5],
+      "normalScale": 0.85,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.0,
+      "maps": {
+        "albedo": "materials/02-warm-walnut/albedo.png",
+        "albedoWebp": "materials/02-warm-walnut/albedo.webp",
+        "normal": "materials/02-warm-walnut/normal.png",
+        "normalWebp": "materials/02-warm-walnut/normal.webp",
+        "roughness": "materials/02-warm-walnut/roughness.png",
+        "roughnessWebp": "materials/02-warm-walnut/roughness.webp",
+        "metallic": "materials/02-warm-walnut/metallic.png",
+        "metallicWebp": "materials/02-warm-walnut/metallic.webp",
+        "ao": "materials/02-warm-walnut/ao.png",
+        "aoWebp": "materials/02-warm-walnut/ao.webp",
+        "preview": "materials/02-warm-walnut/preview.webp"
+      }
+    },
+    {
+      "id": "03-natural-oak",
+      "name": "Natural Oak",
+      "category": "Wood",
+      "swatchHex": "#D2BC9C",
+      "resolution": "2048x2048",
+      "tileRepeat": [1.5, 1.5],
+      "normalScale": 0.85,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.0,
+      "maps": {
+        "albedo": "materials/03-natural-oak/albedo.png",
+        "albedoWebp": "materials/03-natural-oak/albedo.webp",
+        "normal": "materials/03-natural-oak/normal.png",
+        "normalWebp": "materials/03-natural-oak/normal.webp",
+        "roughness": "materials/03-natural-oak/roughness.png",
+        "roughnessWebp": "materials/03-natural-oak/roughness.webp",
+        "metallic": "materials/03-natural-oak/metallic.png",
+        "metallicWebp": "materials/03-natural-oak/metallic.webp",
+        "ao": "materials/03-natural-oak/ao.png",
+        "aoWebp": "materials/03-natural-oak/ao.webp",
+        "preview": "materials/03-natural-oak/preview.webp"
+      }
+    },
+    {
+      "id": "04-honed-travertine",
+      "name": "Honed Travertine",
+      "category": "Stone",
+      "swatchHex": "#D8CCB9",
+      "resolution": "2048x2048",
+      "tileRepeat": [1.5, 1.5],
+      "normalScale": 1.0,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.0,
+      "maps": {
+        "albedo": "materials/04-honed-travertine/albedo.png",
+        "albedoWebp": "materials/04-honed-travertine/albedo.webp",
+        "normal": "materials/04-honed-travertine/normal.png",
+        "normalWebp": "materials/04-honed-travertine/normal.webp",
+        "roughness": "materials/04-honed-travertine/roughness.png",
+        "roughnessWebp": "materials/04-honed-travertine/roughness.webp",
+        "metallic": "materials/04-honed-travertine/metallic.png",
+        "metallicWebp": "materials/04-honed-travertine/metallic.webp",
+        "ao": "materials/04-honed-travertine/ao.png",
+        "aoWebp": "materials/04-honed-travertine/ao.webp",
+        "preview": "materials/04-honed-travertine/preview.webp"
+      }
+    },
+    {
+      "id": "05-slate-charcoal-linen",
+      "name": "Slate Charcoal Linen",
+      "category": "Fabric",
+      "swatchHex": "#333944",
+      "resolution": "2048x2048",
+      "tileRepeat": [2, 2],
+      "normalScale": 0.95,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.25,
+      "sheenRoughness": 0.7,
+      "sheenColor": "#5A6270",
+      "maps": {
+        "albedo": "materials/05-slate-charcoal-linen/albedo.png",
+        "albedoWebp": "materials/05-slate-charcoal-linen/albedo.webp",
+        "normal": "materials/05-slate-charcoal-linen/normal.png",
+        "normalWebp": "materials/05-slate-charcoal-linen/normal.webp",
+        "roughness": "materials/05-slate-charcoal-linen/roughness.png",
+        "roughnessWebp": "materials/05-slate-charcoal-linen/roughness.webp",
+        "metallic": "materials/05-slate-charcoal-linen/metallic.png",
+        "metallicWebp": "materials/05-slate-charcoal-linen/metallic.webp",
+        "ao": "materials/05-slate-charcoal-linen/ao.png",
+        "aoWebp": "materials/05-slate-charcoal-linen/ao.webp",
+        "preview": "materials/05-slate-charcoal-linen/preview.webp"
+      }
+    },
+    {
+      "id": "06-brushed-champagne-brass",
+      "name": "Brushed Champagne Brass",
+      "category": "Metal",
+      "swatchHex": "#CDB484",
+      "resolution": "2048x2048",
+      "tileRepeat": [1.5, 1.5],
+      "normalScale": 0.75,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 1.0,
+      "sheen": 0.0,
+      "maps": {
+        "albedo": "materials/06-brushed-champagne-brass/albedo.png",
+        "albedoWebp": "materials/06-brushed-champagne-brass/albedo.webp",
+        "normal": "materials/06-brushed-champagne-brass/normal.png",
+        "normalWebp": "materials/06-brushed-champagne-brass/normal.webp",
+        "roughness": "materials/06-brushed-champagne-brass/roughness.png",
+        "roughnessWebp": "materials/06-brushed-champagne-brass/roughness.webp",
+        "metallic": "materials/06-brushed-champagne-brass/metallic.png",
+        "metallicWebp": "materials/06-brushed-champagne-brass/metallic.webp",
+        "ao": "materials/06-brushed-champagne-brass/ao.png",
+        "aoWebp": "materials/06-brushed-champagne-brass/ao.webp",
+        "preview": "materials/06-brushed-champagne-brass/preview.webp"
+      }
+    },
+    {
+      "id": "07-matte-ceramic-sand",
+      "name": "Matte Ceramic Sand",
+      "category": "Ceramic",
+      "swatchHex": "#D4C8B8",
+      "resolution": "2048x2048",
+      "tileRepeat": [1.5, 1.5],
+      "normalScale": 0.85,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.0,
+      "maps": {
+        "albedo": "materials/07-matte-ceramic-sand/albedo.png",
+        "albedoWebp": "materials/07-matte-ceramic-sand/albedo.webp",
+        "normal": "materials/07-matte-ceramic-sand/normal.png",
+        "normalWebp": "materials/07-matte-ceramic-sand/normal.webp",
+        "roughness": "materials/07-matte-ceramic-sand/roughness.png",
+        "roughnessWebp": "materials/07-matte-ceramic-sand/roughness.webp",
+        "metallic": "materials/07-matte-ceramic-sand/metallic.png",
+        "metallicWebp": "materials/07-matte-ceramic-sand/metallic.webp",
+        "ao": "materials/07-matte-ceramic-sand/ao.png",
+        "aoWebp": "materials/07-matte-ceramic-sand/ao.webp",
+        "preview": "materials/07-matte-ceramic-sand/preview.webp"
+      }
+    },
+    {
+      "id": "08-forest-velvet",
+      "name": "Forest Velvet",
+      "category": "Fabric",
+      "swatchHex": "#1B4636",
+      "resolution": "2048x2048",
+      "tileRepeat": [1.8, 1.8],
+      "normalScale": 0.9,
+      "roughnessFactor": 1.0,
+      "metalnessFactor": 0.0,
+      "sheen": 0.65,
+      "sheenRoughness": 0.5,
+      "sheenColor": "#3C7D63",
+      "maps": {
+        "albedo": "materials/08-forest-velvet/albedo.png",
+        "albedoWebp": "materials/08-forest-velvet/albedo.webp",
+        "normal": "materials/08-forest-velvet/normal.png",
+        "normalWebp": "materials/08-forest-velvet/normal.webp",
+        "roughness": "materials/08-forest-velvet/roughness.png",
+        "roughnessWebp": "materials/08-forest-velvet/roughness.webp",
+        "metallic": "materials/08-forest-velvet/metallic.png",
+        "metallicWebp": "materials/08-forest-velvet/metallic.webp",
+        "ao": "materials/08-forest-velvet/ao.png",
+        "aoWebp": "materials/08-forest-velvet/ao.webp",
+        "preview": "materials/08-forest-velvet/preview.webp"
+      }
+    }
+  ]
+}

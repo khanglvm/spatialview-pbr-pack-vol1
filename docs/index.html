@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpatialView PBR Materials Vol 1 | 2K E-Commerce Materials &amp; Studio HDRIs</title>
+    <meta
+      name="description"
+      content="8 tileable 2K PBR material sets, 2 studio HDRI domes, and a Khronos-validated GLB shader orb calibrated for Three.js ACES Filmic, model-viewer, Blender, Unity, Unreal, and Apple AR Quick Look."
+    />
+    <meta name="theme-color" content="#0B0D12" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F59E0B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2L3 7v10l9 5 9-5V7l-9-5z'/%3E%3Cpath d='M3 7l9 5 9-5'/%3E%3Cpath d='M12 12v10'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional"
+    />
+    <script type="module" crossorigin src="./assets/index-DO4wlTmH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B7OJa7Mi.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="https://store.khangle.dev">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" />
+            <path d="M3 7l9 5 9-5" />
+            <path d="M12 12v10" />
+          </svg>
+          <span>Khangle Studio</span>
+        </a>
+        <nav class="topbar-actions" aria-label="Primary">
+          <a class="link-quiet" href="#materials">Materials</a>
+          <a class="link-quiet" href="#specs">Specs</a>
+          <a class="btn btn-primary btn-sm" href="https://store.khangle.dev">Get Full Pack ($39)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>SpatialView PBR Materials Vol 1</h1>
+            <p class="hero-lead">
+              Eight tileable 2K e-commerce material sets, two studio HDRI domes, and a Khronos-validated GLB orb calibrated for Three.js ACES Filmic, model-viewer, Blender 5.2, and Apple AR Quick Look.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="https://store.khangle.dev">Buy Commercial Pack ($39)</a>
+              <a
+                class="btn btn-secondary"
+                href="./downloads/spatialview-pbr-sample-boucle-1k-mit.zip"
+                download
+              >
+                Free 1K Sample (MIT)
+              </a>
+            </div>
+
+            <dl class="spec-strip">
+              <div>
+                <dt>Textures</dt>
+                <dd>8 sets, 2048px PNG + WebP</dd>
+              </div>
+              <div>
+                <dt>Lighting</dt>
+                <dd>2 studio .hdr domes</dd>
+              </div>
+              <div>
+                <dt>Maps</dt>
+                <dd>Albedo, Normal +Y, Rough, Metal, AO</dd>
+              </div>
+              <div>
+                <dt>License</dt>
+                <dd>Commercial, unlimited projects</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="stage-card">
+            <div class="stage-viewport" id="orb-stage">
+              <img
+                id="stage-poster"
+                class="stage-poster"
+                src="./previews/01-boucle-cream.webp"
+                alt="Boucle Cream material rendered on studio shader orb"
+                width="640"
+                height="640"
+                fetchpriority="high"
+              />
+              <canvas id="orb-canvas" class="stage-canvas" aria-label="Interactive 3D PBR material orb"></canvas>
+            </div>
+
+            <div class="stage-controls">
+              <div class="stage-meta">
+                <strong id="active-material-name">Boucle Cream</strong>
+                <span class="mono-meta" id="active-material-meta">Fabric | 2048px | Tileable</span>
+              </div>
+
+              <div class="hdri-toggle" role="group" aria-label="Studio lighting dome">
+                <button
+                  type="button"
+                  class="hdri-btn is-active"
+                  data-hdri="studio-softbox-neutral"
+                  aria-pressed="true"
+                >
+                  Softbox Neutral
+                </button>
+                <button
+                  type="button"
+                  class="hdri-btn"
+                  data-hdri="studio-warm-gallery"
+                  aria-pressed="false"
+                >
+                  Warm Gallery
+                </button>
+              </div>
+            </div>
+
+            <div class="swatch-bar" id="swatch-bar" role="radiogroup" aria-label="Select PBR material">
+              <button type="button" class="swatch-btn is-active" data-mat-id="01-boucle-cream" role="radio" aria-checked="true" aria-label="Boucle Cream">
+                <img src="./previews/01-boucle-cream.webp" alt="Boucle Cream" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="02-warm-walnut" role="radio" aria-checked="false" aria-label="Warm Walnut">
+                <img src="./previews/02-warm-walnut.webp" alt="Warm Walnut" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="03-natural-oak" role="radio" aria-checked="false" aria-label="Natural Oak">
+                <img src="./previews/03-natural-oak.webp" alt="Natural Oak" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="04-honed-travertine" role="radio" aria-checked="false" aria-label="Honed Travertine">
+                <img src="./previews/04-honed-travertine.webp" alt="Honed Travertine" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="05-slate-charcoal-linen" role="radio" aria-checked="false" aria-label="Slate Charcoal Linen">
+                <img src="./previews/05-slate-charcoal-linen.webp" alt="Slate Charcoal Linen" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="06-brushed-champagne-brass" role="radio" aria-checked="false" aria-label="Brushed Champagne Brass">
+                <img src="./previews/06-brushed-champagne-brass.webp" alt="Brushed Champagne Brass" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="07-matte-ceramic-sand" role="radio" aria-checked="false" aria-label="Matte Ceramic Sand">
+                <img src="./previews/07-matte-ceramic-sand.webp" alt="Matte Ceramic Sand" width="80" height="80" loading="eager" />
+              </button>
+              <button type="button" class="swatch-btn" data-mat-id="08-forest-velvet" role="radio" aria-checked="false" aria-label="Forest Velvet">
+                <img src="./previews/08-forest-velvet.webp" alt="Forest Velvet" width="80" height="80" loading="eager" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="materials">
+        <div class="container">
+          <h2>Included 2K material sets</h2>
+          <div class="material-grid" id="material-grid">
+            <button type="button" class="material-card is-active" data-mat-id="01-boucle-cream">
+              <img src="./previews/01-boucle-cream.webp" alt="Boucle Cream Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Boucle Cream</div>
+              <div class="material-card-meta">Fabric | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Woven off-white upholstery boucle with looped yarn depth.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="02-warm-walnut">
+              <img src="./previews/02-warm-walnut.webp" alt="Warm Walnut Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Warm Walnut</div>
+              <div class="material-card-meta">Wood | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Straight-grain mid-century American walnut with satin oil pores.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="03-natural-oak">
+              <img src="./previews/03-natural-oak.webp" alt="Natural Oak Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Natural Oak</div>
+              <div class="material-card-meta">Wood | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Light Scandinavian brushed white oak with fine medullary rays.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="04-honed-travertine">
+              <img src="./previews/04-honed-travertine.webp" alt="Honed Travertine Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Honed Travertine</div>
+              <div class="material-card-meta">Stone | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Matte architectural limestone with sedimentary strata and pores.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="05-slate-charcoal-linen">
+              <img src="./previews/05-slate-charcoal-linen.webp" alt="Slate Charcoal Linen Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Slate Charcoal Linen</div>
+              <div class="material-card-meta">Fabric | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Fine-weave dark upholstery linen with subtle yarn slub.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="06-brushed-champagne-brass">
+              <img src="./previews/06-brushed-champagne-brass.webp" alt="Brushed Champagne Brass Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Brushed Champagne Brass</div>
+              <div class="material-card-meta">Metal | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Anisotropic satin architectural brass calibrated for ACES Filmic.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="07-matte-ceramic-sand">
+              <img src="./previews/07-matte-ceramic-sand.webp" alt="Matte Ceramic Sand Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Matte Ceramic Sand</div>
+              <div class="material-card-meta">Ceramic | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Speckled stoneware glaze with subtle wheel-turned texture.</p>
+            </button>
+            <button type="button" class="material-card" data-mat-id="08-forest-velvet">
+              <img src="./previews/08-forest-velvet.webp" alt="Forest Velvet Cycles studio render" width="640" height="640" loading="lazy" />
+              <div class="material-card-title">Forest Velvet</div>
+              <div class="material-card-meta">Fabric | 2048px PNG + WebP</div>
+              <p class="material-card-desc">Deep emerald upholstery velvet with directional brushed pile.</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="specs">
+        <div class="container">
+          <h2>Technical specifications and deliverables</h2>
+          <div class="specs-layout">
+            <div class="panel">
+              <h3>Archive contents</h3>
+              <ul class="plain-list">
+                <li>8 material folders at 2048x2048 px in both PNG and WebP (Albedo sRGB, OpenGL +Y Normal, Roughness, Metallic, Ambient Occlusion) plus a 1024x1024 Cycles preview render per set.</li>
+                <li>2 equirectangular Radiance HDRI domes at 1024x512 px: <code>studio-softbox-neutral.hdr</code> (72.1 KB) and <code>studio-warm-gallery.hdr</code> (80.6 KB).</li>
+                <li><code>01-material-orb-sample.glb</code> (4.76 MB) with <code>KHR_materials_variants</code> across all 8 materials, verified with Khronos <code>gltf-validator</code> (0 errors, 0 warnings).</li>
+                <li><code>spatialview-materials.json</code> swatch manifest and <code>examples/threejs-loader.js</code> drop-in module for Three.js and SpatialView for WooCommerce.</li>
+                <li>Plain-text <code>LICENSE-COMMERCIAL.txt</code> and <code>README.md</code>.</li>
+              </ul>
+            </div>
+
+            <div class="panel">
+              <h3>Three.js quick start</h3>
+              <pre class="code-block"><code>import manifest from './spatialview-materials.json';
+import { loadStudioHdri, loadSpatialViewMaterial } from './examples/threejs-loader.js';
+
+scene.environment = await loadStudioHdri(renderer, './hdri/studio-softbox-neutral.hdr');
+mesh.material = await loadSpatialViewMaterial(manifest.materials[0], {
+  basePath: './',
+  preferWebp: true,
+});</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="buy-band">
+            <div>
+              <h2>SpatialView PBR Materials Vol 1</h2>
+              <p class="buy-note">
+                One-time $39 commercial license for unlimited personal and client 3D storefronts, configurators, and mobile AR scenes. Free MIT 1K Boucle Cream sample available above.
+              </p>
+            </div>
+            <div class="buy-actions">
+              <a class="btn btn-primary" href="https://store.khangle.dev">Get Full 2K Pack ($39)</a>
+              <a class="btn btn-secondary" href="./downloads/spatialview-pbr-sample-boucle-1k-mit.zip" download>
+                Free 1K Sample (MIT)
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Khangle Studio</span>
+        <div class="footer-links">
+          <a href="https://store.khangle.dev">Catalog</a>
+          <a href="./downloads/spatialview-pbr-sample-boucle-1k-mit.zip" download>Free MIT Sample</a>
+          <a href="./models/01-material-orb-sample.glb" download>Sample Orb GLB</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

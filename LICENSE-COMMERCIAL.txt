@@ -1,0 +1,36 @@
+SPATIALVIEW PBR E-COMMERCE MATERIAL & LIGHTING PACK VOL 1
+COMMERCIAL LICENSE (v1.0)
+
+Copyright (c) 2026 Khangle Studio (Khang Le). All rights reserved.
+Canonical hub: https://store.khangle.dev
+
+1. GRANT OF LICENSE
+Purchase of this pack grants the buyer (an individual creator, business, or
+studio) a non-exclusive, worldwide, perpetual, royalty-free commercial license
+to use, modify, and embed the included 2K PBR texture maps, studio HDRI domes,
+sample shader orb GLB, and JSON/JS loader files in:
+- Unlimited personal and commercial 3D product configurators, WooCommerce and
+  Shopify storefronts, web applications, mobile AR experiences (Quick Look,
+  WebXR, Scene Viewer), games, architectural visualizations, marketing renders,
+  and video productions.
+- Unlimited client projects delivered to end clients as compiled scenes, 3D
+  product models, rendered media, or live web storefronts.
+
+2. RESTRICTIONS
+You may not:
+- Resell, redistribute, repackage, or sublicense the raw texture maps, HDRIs,
+  or material pack files as a standalone texture library, material pack, stock
+  asset pack, or competing template bundle.
+- Upload the commercial archive to public repositories, file-sharing sites, or
+  asset marketplaces.
+- Claim original authorship of the unmodified pack.
+
+3. FREE SAMPLE EXCEPTION
+The 1K Boucle Cream starter sample distributed separately on the public
+showcase repository is licensed under the MIT License as stated in its included
+LICENSE-MIT.txt file.
+
+4. WARRANTY DISCLAIMER
+THE ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL KHANGLE STUDIO BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM USE OF THE ASSETS.
