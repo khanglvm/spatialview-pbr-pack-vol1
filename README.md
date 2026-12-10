@@ -5,6 +5,9 @@ Eight tileable 2K (2048x2048 px) PBR material sets, two lightweight studio HDRI 
 Live interactive WebGL material viewer and free MIT 1K sample:
 https://khanglvm.github.io/spatialview-pbr-pack-vol1/
 
+Watch 50s launch film (YouTube):
+https://youtu.be/iVsPyiZrG4s
+
 Commercial pack direct checkout ($39 one-time commercial license):
 https://whop.com/checkout/plan_gZV6lM8LSAUQT
 

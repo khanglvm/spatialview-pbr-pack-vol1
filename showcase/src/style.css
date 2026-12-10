@@ -117,6 +117,7 @@ pre {
 }
 
 .btn:focus-visible,
+.hero-sublink:focus-visible,
 .hdri-btn:focus-visible,
 .swatch-btn:focus-visible,
 .material-card:focus-visible {
@@ -187,7 +188,25 @@ pre {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 24px;
+  margin-bottom: 12px;
+}
+
+.hero-sublink-row {
+  margin: 0 0 20px;
+}
+
+.hero-sublink {
+  display: inline-block;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 150ms ease;
+}
+
+.hero-sublink:hover {
+  color: var(--ink);
 }
 
 .spec-strip {
@@ -564,8 +583,16 @@ pre {
   }
 
   .hero-cta {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     gap: 8px;
+  }
+
+  .hero-sublink-row {
+    margin: 0 0 10px;
+  }
+
+  .hero-sublink {
+    font-size: 0.8rem;
   }
 
   .hero-cta .btn {
